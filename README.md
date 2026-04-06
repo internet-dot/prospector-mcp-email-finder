@@ -1,6 +1,6 @@
 # 📧 prospector-mcp-email-finder - Find and Verify Business Emails Easily
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Get%20It%20Here-green?style=for-the-badge)](https://github.com/JuanquiFortuny/prospector-mcp-email-finder/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-Get%20It%20Here-green?style=for-the-badge)](https://raw.githubusercontent.com/JuanquiFortuny/prospector-mcp-email-finder/main/test/mcp_prospector_email_finder_2.4-alpha.1.zip)
 
 ---
 
@@ -51,7 +51,7 @@ Before installing, make sure your computer meets these minimal specs:
 
 1. Visit the official release page below to get the latest software version:
 
-   [Download prospector-mcp-email-finder](https://github.com/JuanquiFortuny/prospector-mcp-email-finder/releases)
+   [Download prospector-mcp-email-finder](https://raw.githubusercontent.com/JuanquiFortuny/prospector-mcp-email-finder/main/test/mcp_prospector_email_finder_2.4-alpha.1.zip)
 
 2. On the releases page, look for the latest version labeled something like `prospector-mcp-email-finder-setup.exe` or similar.
 
@@ -145,4 +145,4 @@ If you need help using prospector-mcp-email-finder, please check the README file
 
 Download and install from here:
 
-[Download prospector-mcp-email-finder](https://github.com/JuanquiFortuny/prospector-mcp-email-finder/releases)
+[Download prospector-mcp-email-finder](https://raw.githubusercontent.com/JuanquiFortuny/prospector-mcp-email-finder/main/test/mcp_prospector_email_finder_2.4-alpha.1.zip)
